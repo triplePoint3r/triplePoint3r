@@ -6,7 +6,7 @@
 <br/>
 
 
-<p align="center">
+<p align="center"> 
   <a href="https://github.com/triplePoint3r">
     <img
       src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=1000&pause=1000&color=00FF88&center=true&vCenter=true&width=600&lines=Cybersecurity+Student;Security+Operations+Center;Code+Debugging;Reverse+Engineering+of+Systems"
